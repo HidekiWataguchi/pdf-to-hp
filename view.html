@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">読み込み中… | LPA現場安心シリーズ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="viewer-body">
+<div id="loadingState" class="viewer-state">読み込み中…</div>
+<div id="notFoundState" class="viewer-state hidden">ページが見つかりませんでした。URLをご確認ください。</div>
+
+<div id="viewerWrap" class="viewer-wrap hidden">
+  <header class="viewer-header">
+    <h1 id="docTitle"></h1>
+    <span id="pageCounter" class="page-counter"></span>
+  </header>
+  <main id="pagesContainer" class="pages-container"></main>
+</div>
+
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDF→HP変換ツール | LPA現場安心シリーズ</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>PDF → HP 変換ツール</h1>
+    <p class="lead">PDFまたは画像ファイルをアップロードすると、閲覧用のURLが発行されます。</p>
+  </header>
+
+  <main class="card">
+    <label class="dropzone" id="dropzone">
+      <input type="file" id="fileInput" accept="application/pdf,image/png,image/jpeg,image/webp,image/gif">
+      <span id="dropzoneText">ここにファイルをドラッグ、またはクリックして選択<br><small>PDF / PNG / JPEG / WEBP / GIF（最大20MB）</small></span>
+    </label>
+
+    <div id="fileInfo" class="file-info hidden"></div>
+
+    <button id="uploadBtn" class="btn" disabled>アップロードしてURLを発行</button>
+
+    <div id="progressWrap" class="progress-wrap hidden">
+      <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+      <p id="progressText" class="progress-text"></p>
+    </div>
+
+    <div id="resultBox" class="result-box hidden">
+      <p>公開用URLを発行しました。</p>
+      <div class="result-url-row">
+        <input id="resultUrl" type="text" readonly>
+        <button id="copyBtn" class="btn btn-secondary">コピー</button>
+      </div>
+      <a id="openLink" href="#" target="_blank" rel="noopener" class="open-link">ページを開く ↗</a>
+    </div>
+
+    <div id="errorBox" class="error-box hidden"></div>
+  </main>
+
+  <footer>
+    <p>DX Hearing Dashboard 共有DBを使用</p>
+  </footer>
+</div>
+
+<script type="module" src="upload.js"></script>
+</body>
+</html>
